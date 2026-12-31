@@ -1,0 +1,13 @@
+name: PulsePad
+options:
+  bundleIdPrefix: com.bbebbo01
+targets:
+  PulsePad:
+    type: application
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources: [Sources]
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: com.bbebbo01.pulsepad
+      INFOPLIST_KEY_CFBundleDisplayName: PulsePad
+      GENERATE_INFOPLIST_FILE: YES
